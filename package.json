@@ -24,10 +24,10 @@
     "lunr-languages": "1.24.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/lunr": "2.3.7",
     "mvw-search-index": "3.0.4",
     "typescript": "7.0.2",
-    "vnu-jar": "26.12.9"
+    "vnu-jar": "26.12.12"
   }
 }
