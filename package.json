@@ -27,7 +27,7 @@
     "@biomejs/biome": "2.6.11",
     "@types/lunr": "2.3.7",
     "mvw-search-index": "3.0.4",
-    "typescript": "7.0.2",
-    "vnu-jar": "26.12.12"
+    "typescript": "7.1.2",
+    "vnu-jar": "26.12.17"
   }
 }
