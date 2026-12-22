@@ -4,6 +4,12 @@ Wichtige Änderungen an der Seite. Format: [Keep a Changelog](https://keepachang
 Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: siehe [README](README.md#veröffentlichen).
 Ältere Versionen ohne Changelog: Git-Tags `2024.06.16` bis `2026.10.13`.
 
+## [2026.12.22-1] - 2026-12-22
+
+### Geändert
+
+- Rezept Pizza Parma: neuer Teig mit Vorteig (24 Stunden, 4 Pizzen), kurz und heiß auf dem Pizzastein gebacken.
+
 ## [2026.12.22] - 2026-12-22
 
 ### Neu

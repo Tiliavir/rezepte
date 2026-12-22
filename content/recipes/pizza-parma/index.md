@@ -4,14 +4,18 @@ date: 2020-10-31T23:01:35+01:00
 
 title: Pizza Parma
 
+sourceName: Pizzateig (Backen macht glücklich)
+sourceURL: https://www.backenmachtgluecklich.de/rezepte/pizzateig.html
+
 category: Teig
 cuisine: Italienisch
 tags: 
 - Pizza
 
-yield: 2
-prepTime: 20
-cookTime: 100
+yield: 4 Pizzen
+prepTime: 60
+cookTime: 30
+totalTime: 1440
 
 ingredients:
 - Parmaschinken
@@ -24,26 +28,37 @@ ingredients:
 - Chilipulver
 
 directions:
-- Ofen vorheizen auf 250°C
-- Pizzateig mit Tomatensauce bestreichen
-- Mit Mozzarella und geriebenem Käse bestreuen
-- 15 Minuten backen bis der Teig schön knusprig ist
-- Mit Parmaschinken, Rucola, Parmesanspänen und geviertelten Cocktailtomaten belegen
+- Ofen mit Pizzastein oder -stahl auf höchster Stufe (250 bis 300°C Ober-/Unterhitze) gründlich vorheizen, ein dicker Stein braucht deutlich länger als 15 Minuten.
+- Mozzarella in Stücke zupfen und abtropfen lassen. Cocktailtomaten vierteln, Parmesan in Späne hobeln.
+- Arbeitsfläche großzügig mit Grieß bestreuen, eine Teigkugel vorsichtig hineinlegen und einmal wenden.
+- Teig mit den Fingerspitzen von der Mitte nach außen drücken, dabei einen etwa 2cm breiten Rand dick lassen. Dann sanft auseinanderziehen, kein Nudelholz verwenden.
+- Dünn mit Tomatensauce bestreichen, Rand frei lassen. Mit Mozzarella und geriebenem Käse bestreuen.
+- Mit einer mit Grieß bestreuten Schaufel auf den heißen Stein schieben und 4 bis 7 Minuten backen, bis der Rand Blasen wirft und braune Stellen hat. Währenddessen die nächste Pizza belegen.
+- Erst nach dem Backen mit Parmaschinken, Rucola, Parmesanspänen und Cocktailtomaten belegen, mit Salz, Pfeffer und Chilipulver würzen.
 
 components:
+- title: "Vorteig (am Vorabend)"
+  ingredients:
+  - 200g Weizenmehl (Type 00 oder 550)
+  - 200ml kaltes Wasser
+  - 0,5g frische Hefe
+  directions:
+  - Hefe in einem Gefäß mit mindestens 1l Volumen im Wasser auflösen, Mehl klümpchenfrei einrühren.
+  - Abgedeckt bei Zimmertemperatur 15 bis 20 Stunden stehen lassen, bis der Vorteig voller Blasen und in der Mitte leicht eingesunken ist.
 - title: "Pizzateig"
   ingredients:
-  - 500g Mehl, Typ 405
-  - 200ml Wasser
-  - 50ml Milch
-  - 2 EL Olivenöl
-  - 1 TL Salz
-  - 1 Wf Hefe (oder Trockenhefe)
+  - 300g Weizenmehl (Type 00 oder 550)
+  - 110ml kaltes Wasser
+  - 2g frische Hefe
+  - 13g Salz
+  - 15g Olivenöl
+  - Hartweizengrieß zum Formen
   directions:
-  - Das Wasser und die milch leicht erwärmen und in einer Schüssel mit dem Salz, einer Prise Zucker, der Hefe und dem Öl gut verrühren. 
-  - Nun die Flüssigkeit über das Mehl gießen und gut verkneten - zuerst mit dem Knethaken eines Mixers und danach mit der Hand - so wird der Teig glatt und geschmeidig. Sollte der Teig kleben, einfach mehr Mehl zufügen. 
-  - Den fertigen Teig zudecken (mit einem Küchentuch) und für ca. 40 Minuten an einem warmen Ort ruhen lassen - dadurch verdoppelt er sein Volumen. 
-  - Nun den Pizzateig auf einer bemehlten Arbeitsfläche ausrollen und nach Belieben belegen - der Teig braucht im Ofen je nach Belag ca. 15-25 Minuten. 
+  - Vorteig mit Wasser und Hefe in die Schüssel der Küchenmaschine geben, dann Mehl, Salz und Öl zufügen.
+  - 5 Minuten auf mittlerer, dann 10 Minuten auf hoher Stufe kneten, bis der Teig glatt und eher fest ist.
+  - Teig möglichst ohne Mehl ein paarmal dehnen und falten, zu einer straffen Kugel formen und 5 Minuten ruhen lassen.
+  - In 4 gleich große Stücke teilen und jedes straff rundwirken, Naht nach unten.
+  - Mit Abstand in eine große Form setzen und abgedeckt 3 bis 6 Stunden gehen lassen, bis die Kugeln deutlich größer und luftig sind.
 - title: "Pizza-Tomatensauce"
   ingredients:
   - 500ml passierte Tomaten
@@ -53,7 +68,12 @@ components:
   - Salz und Pfeffer
   - Chilipulver
   directions:
-  - Zwiebeln und Knoblauch in Olivenöl andünsten
-  - passierte Tomaten hinzugeben und aufkochen
-  - mit Salz, Pfeffer und Chilipulver abschmecken.
+  - Zwiebel und Knoblauch fein würfeln und in Olivenöl andünsten.
+  - Passierte Tomaten hinzugeben, aufkochen und dicklich einkochen lassen, damit der Boden knusprig bleibt.
+  - Mit Salz, Pfeffer und Chilipulver abschmecken und abkühlen lassen.
 ---
+
+- Zeitplan für 19 Uhr: Vorteig am Vorabend gegen 19 Uhr ansetzen, am nächsten Tag gegen 13 Uhr kneten und Kugeln formen.
+- Mit Trockenhefe: 0,2g für den Vorteig und 0,7g für den Pizzateig.
+- Ohne Pizzastein: Teig auf Backpapier ausziehen und samt Papier auf das heiße Blech schieben (maximale Temperatur des Blechs beachten). Der Boden wird etwas weniger knusprig.
+- Wenn es schnell gehen muss: Vorteig weglassen, alle Teigzutaten mit insgesamt 15g frischer Hefe verkneten, 1 bis 1 1/2 Stunden warm gehen lassen, Kugeln formen und nochmals 30 Minuten gehen lassen.
