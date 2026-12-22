@@ -11,7 +11,7 @@ tags:
 - Spätzle
 - Wohlfühlessen
 
-yield: 4 Portionen
+yield: 3 Portionen
 prepTime: 15
 cookTime: 40
 
@@ -52,7 +52,7 @@ directions:
 - Zwiebeln samt Bratfett darauf verteilen, mit Pfeffer und Schnittlauch bestreuen und sofort servieren.
 ---
 
-- Eine Shaker-Füllung reicht für 2 Portionen.
+- Eine Shaker-Füllung ergibt 1 bis 2 Portionen, für 4 Personen mit großem Hunger drei Füllungen und mehr Käse nehmen.
 - Ist der Teig zu fest für den Shaker, einen Schluck Wasser zugeben und nochmals schütteln. Ist er zu dünn, einen Löffel Mehl.
 - Nicht abschrecken: Die Spätzle müssen heiß sein, damit der Käse Fäden zieht.
 - Dazu passt grüner Salat.
