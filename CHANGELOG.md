@@ -4,6 +4,12 @@ Wichtige Änderungen an der Seite. Format: [Keep a Changelog](https://keepachang
 Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: siehe [README](README.md#veröffentlichen).
 Ältere Versionen ohne Changelog: Git-Tags `2024.06.16` bis `2026.10.13`.
 
+## [2026.12.22-2] - 2026-12-22
+
+### Neu
+
+- Illustrationen im Stil „Tusche und Aquarell“ für alle 70 Rezepte, die noch kein Bild hatten – gezeigt wird das fertige Gericht.
+
 ## [2026.12.22-1] - 2026-12-22
 
 ### Geändert
