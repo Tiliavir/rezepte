@@ -23,8 +23,9 @@ YAML muss gültig sein.
    Gibt es ein ähnliches Rezept, nachfragen, bevor eine Kopie entsteht.
 3. **Normalisieren** nach den Regeln unten.
 4. **Datei schreiben** (eine pro Rezept; geteilte Komponenten siehe unten).
-5. **Prüfen**: YAML muss sich fehlerfrei parsen lassen, `npm run build` muss grün sein.
-6. **Auf einem Branch committen und einen PR gegen `main` öffnen** – nicht direkt
+5. **Illustrieren**: Ohne eigenes Foto mit dem Skill `recipe-illustrator` eine `illustration.jpg` anlegen.
+6. **Prüfen**: YAML muss sich fehlerfrei parsen lassen, `npm run build` muss grün sein.
+7. **Auf einem Branch committen und einen PR gegen `main` öffnen** – nicht direkt
    auf `main` pushen.
 
 ## Regeln
@@ -96,7 +97,7 @@ Pfad: `content/recipes/<slug>/index.md`
 | `authorURL` | optional | Profil- oder Über-mich-Seite |
 | `sourceName` | wenn bekannt | Originaltitel des Rezepts |
 | `sourceURL` | bei URL-Quelle | Link zum Original |
-| `image` | optional | nur eigene Fotos im Rezeptordner, keine Bilder der Quelle |
+| `image` | optional | nur für eigene Fotos im Rezeptordner, keine Bilder der Quelle; ohne Foto Illustration anlegen (Schritt 5) |
 | `category` | ja | einer der Werte unten |
 | `cuisine` | optional | Landesküche, z.B. `Deutsch`, `Italienisch`, `Japanisch` |
 | `tags` | optional | Hauptzutat, Anlass, Saison, Ernährungsform |

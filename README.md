@@ -33,7 +33,8 @@ hugo new --kind recipe-bundle recipes/rezeptname
 ```
 
 Oder mit dem Skill `recipe-normalizer` (`.claude/skills/`) aus einer URL, einem Foto oder PDF.
-Bilder vorher verkleinern: `mogrify -strip -resize 2000x2000 **/*.jpg`
+Rezepte ohne eigenes Foto bekommen mit dem Skill `recipe-illustrator` eine Illustration im einheitlichen Stil.
+Fotos vorher verkleinern: `mogrify -strip -resize 2000x2000 **/*.jpg`
 
 ### Komponenten
 
