@@ -7,7 +7,7 @@ title: Pizza Parma
 sourceName: Pizzateig (Backen macht glücklich)
 sourceURL: https://www.backenmachtgluecklich.de/rezepte/pizzateig.html
 
-category: Teig
+category: Hauptgericht
 cuisine: Italienisch
 tags: 
 - Pizza
@@ -21,7 +21,7 @@ ingredients:
 - Parmaschinken
 - Cocktailtomaten
 - Rucola
-- 6 kleine Kugeln Mozzarella
+- Mozzarella
 - geriebener Käse
 - Parmesan
 - Salz und Pfeffer

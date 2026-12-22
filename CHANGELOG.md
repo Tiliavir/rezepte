@@ -8,7 +8,7 @@ Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: sieh
 
 ### Geändert
 
-- Rezept Pizza Parma: neuer Teig mit Vorteig (24 Stunden, 4 Pizzen), kurz und heiß auf dem Pizzastein gebacken.
+- Rezept Pizza Parma: neuer Teig mit Vorteig (24 Stunden, 4 Pizzen), kurz und heiß auf dem Pizzastein gebacken; jetzt unter „Hauptgericht“ statt „Teig“.
 
 ## [2026.12.22] - 2026-12-22
 
