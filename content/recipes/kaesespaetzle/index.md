@@ -27,17 +27,17 @@ components:
   - Beiseitestellen, das Bratfett aufheben.
 - title: "Spätzleteig"
   ingredients:
-  - 4 Eier
-  - 200ml Wasser
+  - 100ml Wasser
+  - 4 Eier (Größe L)
+  - 300g Spätzlemehl
   - 1 TL Salz
-  - 400g Mehl (Spätzlemehl oder Type 405)
   directions:
-  - Je die Hälfte von Eiern, Wasser, Salz und Mehl in dieser Reihenfolge in den Spätzle-Shaker geben.
+  - Für die erste Füllung 50ml Wasser, 2 Eier, 150g Mehl und 1/2 TL Salz in dieser Reihenfolge in den Spätzle-Shaker geben.
   - Verschließen und kräftig schütteln, bis der Teig glatt ist und zäh fließt.
   - Teig 10 Minuten ruhen lassen. Ist der Shaker leer, die zweite Hälfte genauso schütteln, sie kann direkt ins Wasser.
 
 ingredients:
-- 200g Bergkäse, kräftig
+- 150g Bergkäse, kräftig
 - 100g Emmentaler Käse
 - Pfeffer
 - Schnittlauch
@@ -52,6 +52,7 @@ directions:
 - Zwiebeln samt Bratfett darauf verteilen, mit Pfeffer und Schnittlauch bestreuen und sofort servieren.
 ---
 
+- Eine Shaker-Füllung reicht für 2 Portionen.
 - Ist der Teig zu fest für den Shaker, einen Schluck Wasser zugeben und nochmals schütteln. Ist er zu dünn, einen Löffel Mehl.
 - Nicht abschrecken: Die Spätzle müssen heiß sein, damit der Käse Fäden zieht.
 - Allgäuer Art: 50g Emmentaler durch Weißlacker oder Romadur ersetzen.
