@@ -23,7 +23,7 @@ components:
   - 1 Prise Salz
   directions:
   - Zwiebeln in feine Ringe schneiden.
-  - Butterschmalz in einer großen Pfanne erhitzen, Zwiebeln mit dem Salz bei mittlerer Hitze 20 bis 25 Minuten goldbraun braten, dabei öfter wenden.
+  - Butterschmalz in einer großen Pfanne erhitzen, Zwiebeln mit Salz bei mittlerer Hitze 20 bis 25 Minuten goldbraun braten, dabei öfter wenden.
   - Beiseitestellen, das Bratfett aufheben.
 - title: "Spätzleteig"
   ingredients:
@@ -34,7 +34,8 @@ components:
   directions:
   - Für die erste Füllung 50ml Wasser, 2 Eier, 150g Mehl und 1/2 TL Salz in dieser Reihenfolge in den Spätzle-Shaker geben.
   - Verschließen und kräftig schütteln, bis der Teig glatt ist und zäh fließt.
-  - Teig 10 Minuten ruhen lassen. Ist der Shaker leer, die zweite Hälfte genauso schütteln, sie kann direkt ins Wasser.
+  - Teig 10 Minuten ruhen lassen, dann ins heisse Wasser drücken.
+  - Und nochmal wiederholen.
 
 ingredients:
 - 150g Bergkäse, kräftig
@@ -43,16 +44,16 @@ ingredients:
 - Schnittlauch
 
 directions:
-- Käse grob reiben und mischen. Ofen mit einer Auflaufform auf 100°C Ober-/Unterhitze vorheizen.
+- Käse grob reiben und mischen. Ofen mit einer Auflaufform auf 100°C Ober-/Unterhitze vorheizen (etwas Butter zum einfetten darin zergehenlassen).
 - Reichlich Salzwasser in einem großen Topf aufkochen, dann nur noch sieden lassen.
 - Teig portionsweise aus dem Shaker ins Wasser drücken. Sobald die Spätzle oben schwimmen, noch etwa 1 Minute ziehen lassen.
-- Spätzle mit der Schaumkelle herausheben, kurz abtropfen lassen und heiß in die Form geben. Sofort eine Schicht Käse darüberstreuen, Form zurück in den Ofen stellen.
+- Spätzle mit der Schaumkelle abheben, abtropfen lassen und heiß in die Form geben. Sofort eine Schicht Käse darüberstreuen, Form zurück in den Ofen stellen.
 - Weiter abwechselnd Spätzle und Käse schichten, mit Käse abschließen.
 - 2 bis 3 EL Kochwasser darübergeben und im Ofen etwa 5 Minuten schmelzen lassen.
-- Zwiebeln samt Bratfett darauf verteilen, mit Pfeffer und Schnittlauch bestreuen und sofort servieren.
+- Wenn es eine Kruste geben soll, Temperatur erhöhen auf einen höheren Rost stellen.
+- Zwiebeln samt Bratfett darauf verteilen, mit Pfeffer und Schnittlauch bestreuen und servieren.
 ---
 
-- Eine Shaker-Füllung ergibt 1 bis 2 Portionen, für 4 Personen mit großem Hunger drei Füllungen und mehr Käse nehmen.
 - Ist der Teig zu fest für den Shaker, einen Schluck Wasser zugeben und nochmals schütteln. Ist er zu dünn, einen Löffel Mehl.
-- Nicht abschrecken: Die Spätzle müssen heiß sein, damit der Käse Fäden zieht.
+- Die Spätzle müssen heiß in die Form, damit der Käse Fäden zieht.
 - Dazu passt grüner Salat.
