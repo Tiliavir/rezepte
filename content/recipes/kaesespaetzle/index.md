@@ -55,5 +55,4 @@ directions:
 - Eine Shaker-Füllung reicht für 2 Portionen.
 - Ist der Teig zu fest für den Shaker, einen Schluck Wasser zugeben und nochmals schütteln. Ist er zu dünn, einen Löffel Mehl.
 - Nicht abschrecken: Die Spätzle müssen heiß sein, damit der Käse Fäden zieht.
-- Allgäuer Art: 50g Emmentaler durch Weißlacker oder Romadur ersetzen.
-- Dazu passt grüner Salat oder Kartoffelsalat.
+- Dazu passt grüner Salat.
