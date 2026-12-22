@@ -24,6 +24,7 @@ In einem Pull Request die Version setzen (`npm version --no-git-tag-version JJJJ
 [CHANGELOG.md](CHANGELOG.md) einen Abschnitt `## [JJJJ.M.T] - JJJJ-MM-TT` ergänzen, dann mergen.
 Der Release-Workflow sieht die neue Version, baut und prüft alles, veröffentlicht auf GitHub Pages
 und legt Tag `vJJJJ.M.T` samt GitHub-Release an. Keine Tags von Hand pushen.
+Weitere Versionen am selben Tag bekommen `-n` angehängt: `JJJJ.M.T-1`, `JJJJ.M.T-2` …
 
 ## Rezept hinzufügen
 
