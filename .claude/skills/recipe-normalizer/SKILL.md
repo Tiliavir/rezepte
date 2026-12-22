@@ -103,6 +103,7 @@ Pfad: `content/recipes/<slug>/index.md`
 | `yield` | ja | mit Einheit: `4 Portionen`, `12 Stück`, `1 Kuchen` |
 | `prepTime` | optional | Minuten, nur Zahl (sonst bricht der Build ab) |
 | `cookTime` | optional | Minuten, nur Zahl |
+| `totalTime` | optional | Minuten, nur Zahl; setzen, wenn Ruhe-, Geh- oder Kühlzeiten dazukommen, sonst gilt `prepTime` + `cookTime` |
 | `ingredients` | ja* | *entfällt, wenn alles in Komponenten steckt |
 | `components` | optional | inline-Komponenten oder Titel geteilter Komponenten |
 | `directions` | ja | |
