@@ -14,7 +14,8 @@ jobs:
 
   dependabot:
     needs: check
-    if: github.actor == 'dependabot[bot]' && github.event_name == 'pull_request'
+    # PR author, not github.actor: a Dependabot PR repaired by someone else still merges itself
+    if: github.event_name == 'pull_request' && github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-24.04
     permissions:
       pull-requests: write
