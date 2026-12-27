@@ -24,7 +24,7 @@ ingredients:
 - 1 Knoblauchzehe
 - 1 rote Chilischote
 - 250g Hähnchengeschnetzeltes
-- 1.5g Gewürzmischung „Hello Smoky Paprika“
+- 1/2 TL Paprikapulver, geräuchert
 - 285g Mais (Dose, mit Flüssigkeit)
 - 6g Hühnerbrühe (Pulver)
 - 400ml Wasser
@@ -39,7 +39,7 @@ directions:
 - Schalotte grob würfeln, Knoblauch grob hacken, Hähnchen trocken tupfen.
 - 1 EL Öl in einem großen Topf erhitzen, grünen Porree darin 2 bis 3 Minuten weich braten und herausnehmen.
 - 1 EL Öl im selben Topf erhitzen, Hähnchen darin 3 bis 4 Minuten rundherum braten, bis es innen nicht mehr rosa ist.
-- Topf vom Herd ziehen, Paprika-Gewürz unterrühren, Hähnchen herausnehmen.
+- Topf vom Herd ziehen, Paprikapulver unterrühren, Hähnchen herausnehmen.
 - Restliches Öl erhitzen, weißen Porree, Schalotte und Knoblauch 2 bis 3 Minuten anbraten.
 - Mit 400ml heißem Wasser ablöschen, Brühpulver und die Hälfte vom Mais zugeben. Zugedeckt 7 bis 9 Minuten köcheln lassen, bis der Porree weich ist.
 - Chili längs halbieren, entkernen und in feine Streifen schneiden.
@@ -49,4 +49,3 @@ directions:
 ---
 
 - Chilis sind unterschiedlich scharf, also vorsichtig dosieren.
-- Ohne die HelloFresh-Gewürzmischung: geräuchertes Paprikapulver nach Geschmack.

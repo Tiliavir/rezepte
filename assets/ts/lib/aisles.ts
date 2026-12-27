@@ -36,13 +36,13 @@ const AISLES: Aisle[] = [
   {
     name: "Vorrat",
     words: words(
-      "brühe bulgur couscous dose essig glasnudel gnocchi kichererbse kokosmilch linse nudel pasta quinoa reis sesam soße sauce sojasoße spaghetti tahin tomatenmark udon senf ketchup mayo brot bun wrap tortilla laugenstange panko paniermehl wein sambal",
+      "brühe gemüsebrühe bulgur couscous dose essig glasnudel gnocchi kichererbse kokosmilch linse nudel pasta quinoa reis sesam soße sauce sojasoße spaghetti tahin tomatenmark udon senf ketchup mayo brot bun wrap tortilla laugenstange panko paniermehl wein sambal",
     ),
   },
   {
     name: "Gewürze & Öl",
     words: words(
-      "anis cayenne curry gewürz gewürzmischung kardamom kreuzkümmel kümmel lorbeer muskat nelke oregano öl olivenöl pflanzenöl rapsöl sesamöl sonnenblumenöl kokosöl chiliöl paprikapulver pfeffer salz sternanis zimt kurkuma chiliflocken ingwerpulver",
+      "anis cayenne curry gewürz knoblauchpulver kardamom kreuzkümmel kümmel lorbeer muskat nelke oregano öl olivenöl pflanzenöl rapsöl sesamöl sonnenblumenöl kokosöl chiliöl paprikapulver pfeffer salz sternanis zimt kurkuma chiliflocken ingwerpulver",
     ),
   },
 ];

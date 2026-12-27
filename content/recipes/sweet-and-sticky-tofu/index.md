@@ -25,13 +25,13 @@ components:
   - 1 Zwiebel
   - 1 Knoblauchzehe
   - 5g Ingwerpaste
-  - 2g Gewürzmischung „Hello Curry“
+  - 1 TL Currypulver
   - 300ml Wasser
   - 1/4 TL Salz
   - pflanzliche Margarine
   directions:
   - Zwiebel fein würfeln, Knoblauch fein hacken.
-  - Etwas Margarine in einem kleinen Topf erhitzen. Curry-Gewürz, Zwiebel, Knoblauch und Ingwerpaste 2 bis 3 Minuten ohne Farbe anschwitzen.
+  - Etwas Margarine in einem kleinen Topf erhitzen. Currypulver, Zwiebel, Knoblauch und Ingwerpaste 2 bis 3 Minuten ohne Farbe anschwitzen.
   - Mit 300ml heißem Wasser ablöschen, salzen und aufkochen.
   - Reis zugeben und zugedeckt bei niedriger Hitze 10 Minuten köcheln lassen.
   - Vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen.
@@ -70,5 +70,3 @@ directions:
 - Reis auf tiefe Teller verteilen, Brokkoli und Tofu mit Sauce darauf anrichten.
 - Mit Erdnüssen bestreuen.
 ---
-
-- Ohne die HelloFresh-Gewürzmischung: Currypulver nach Geschmack.

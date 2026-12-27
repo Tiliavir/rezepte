@@ -36,14 +36,17 @@ components:
   - 140g Mais (Dose)
   - 25g Frühlingszwiebel
   - 1 Knoblauchzehe
-  - 6g Gewürzmischung „Hello Fiesta“
+  - 1 TL Paprikapulver, edelsüß
+  - 1 TL Kreuzkümmel, gemahlen
+  - 1/2 TL Oregano, getrocknet
+  - 1/4 TL Chiliflocken
   - 1 EL Öl
   - Salz
   - Pfeffer
   directions:
   - Frühlingszwiebel in feine Ringe schneiden, weißen und grünen Teil trennen. Knoblauch fein hacken.
   - Bohnen und Mais in einem Sieb abtropfen lassen.
-  - Öl in einer großen Pfanne erhitzen. Mais, Bohnen, weiße Zwiebelringe, Knoblauch und Fiesta-Gewürz 5 bis 6 Minuten braten.
+  - Öl in einer großen Pfanne erhitzen. Mais, Bohnen, weiße Zwiebelringe, Knoblauch und Gewürze 5 bis 6 Minuten braten.
   - Mit Salz und Pfeffer abschmecken.
 - title: "Limettendressing"
   ingredients:
@@ -78,4 +81,3 @@ directions:
 ---
 
 - Klassische Worcestersauce enthält Sardellen. Für die vegane Variante auf das Etikett achten.
-- Ohne die HelloFresh-Gewürzmischung: Kreuzkümmel, Paprikapulver und etwas Chili nach Geschmack.

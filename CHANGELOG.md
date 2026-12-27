@@ -15,7 +15,7 @@ Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: sieh
 
 ### Behoben
 
-- Einkaufsliste: Gewürzmischungen stehen bei den Gewürzen (auch „Hello Paprika“), Laugenstangen beim Vorrat.
+- Einkaufsliste: Knoblauchpulver steht bei den Gewürzen, Gemüsebrühe und Laugenstangen beim Vorrat.
 
 ## [2026.12.22-2] - 2026-12-22
 
