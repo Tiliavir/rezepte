@@ -85,6 +85,55 @@ export default {
     },
     { k: 1.12 },
   ],
+  "laugen-kaese-knoedel": [
+    "H",
+    () => {
+      // Porree in feinen Streifen, von weiss bis hellgrün
+      const leek = () => {
+        const [c, hi] = pick([
+          ["#dbe8ae", "#f7fae0"],
+          ["#b9d47c", "#e6f2bc"],
+          ["#93bd5c", "#d3e8a4"],
+          ["#f1f0d0", "#fffdf0"],
+        ]);
+        return K.strip(c, hi, R(24, 44), 12)();
+      };
+      // Laugenwürfel: helle Krume, einzelne mit brauner Laugenkruste
+      const crumb = () => K.dice(pick(["#eebf72", "#e6ae5c", "#f3cd88"]), "#fbe6b4", 25)();
+      const crust = () => K.dice(pick(["#97481c", "#ab5a24", "#83391a"]), "#cf8544", 25)();
+      const cheese = () => P(blob(R(20, 34), R(12, 20), 0.2, 9), pick(["#f6c64c", "#f2b63c"]), { sw: 2.5 });
+      const ball = () => {
+        const d = blob(150, 144, 0.035, 14);
+        return (
+          D(14, 22, 154, "#8f7a4a", 0.35) +
+          at(0, 0, 0, 1, P(d, "#dd9d4a"), "m") +
+          clipTo(
+            d,
+            pile(146, [
+              [44, crumb],
+              [24, crust],
+              [12, cheese],
+            ]) +
+              L("M-128 60C-90 150 90 150 132 50", "#6b3212", 46, 0.22) +
+              L("M-84 -84Q-30 -124 40 -112", "#ffffff", 15, 0.4),
+          ) +
+          at(0, 0, 0, 1, `<path d="${d}" fill="none" stroke="${INK}" stroke-width="6"/>`, "m") +
+          grp(rep(9, () => pl(R(-85, 85), R(-85, 85), R(360), 0.8, K.par())))
+        );
+      };
+      return bowl(
+        "#4f6f58",
+        "#f8edca",
+        swirl("#eedfae", 330) +
+          pile(365, [[150, leek]]) +
+          parsley(26, 350, 0.75) +
+          pepper(60, 350) +
+          pl(-160, -95, 0, 1, ball()) +
+          pl(165, -75, 70, 1, ball()) +
+          pl(-5, 170, 200, 1, ball()),
+      );
+    },
+  ],
   "avocado-philadelphia-knaeckebrot": [
     "S",
     () =>
@@ -803,6 +852,33 @@ export default {
             ]),
           ),
       );
+    },
+  ],
+  "sweet-and-sticky-tofu": [
+    "V",
+    () => {
+      const glazed = () =>
+        K.dice(pick(["#b8401c", "#c9531f", "#a63518"]), "#f0935a", 38)() +
+        L("M-20 -22Q-4 -28 12 -24", "#ffe3c4", 6, 0.8);
+      const peanut = () =>
+        P("M-22 0C-20 -17 18 -18 23 0C18 17 -20 16 -22 0Z", pick(["#edcb8e", "#e3b970"]), { sw: 3 }) +
+        L("M-15 0Q0 -4 16 0", "#b5843e", 3);
+      return bowl(
+        "#b3204a",
+        "#e9b52e",
+        pile(385, [[760, K.rice("#f8d455")]]) +
+          pl(-150, -110, 0, 1, pile(205, [[25, K.floret, 1.45]])) +
+          pl(120, 110, 0, 1, D(0, 0, 175, "#a63a16", 0.45) + pile(195, [[24, glazed]])) +
+          pl(90, 80, 0, 1, pile(230, [[24, peanut]])),
+      );
+    },
+    {
+      x: 690,
+      k: 1.14,
+      items: [
+        [F.rest, 1360, 330, 0, 1],
+        [F.chopsticks, 1360, 640, 0, 1],
+      ],
     },
   ],
   "tofu-curry": [

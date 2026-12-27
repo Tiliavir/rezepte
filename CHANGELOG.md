@@ -4,6 +4,19 @@ Wichtige Änderungen an der Seite. Format: [Keep a Changelog](https://keepachang
 Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: siehe [README](README.md#veröffentlichen).
 Ältere Versionen ohne Changelog: Git-Tags `2024.06.16` bis `2026.10.13`.
 
+## [2026.12.27] - 2026-12-27
+
+### Neu
+
+- Rezept: Gebackene Laugen-Käse-Knödel auf Rahmporree.
+- Rezept: Tex-Mex-Maiscremesuppe mit rauchigem Hähnchen.
+- Rezept: Veganer Tex-Mex-Salat mit Guacamole.
+- Rezept: Sweet & Sticky Tofu mit Erdnüssen.
+
+### Behoben
+
+- Einkaufsliste: Knoblauchpulver steht bei den Gewürzen, Gemüsebrühe und Laugenstangen beim Vorrat.
+
 ## [2026.12.22-2] - 2026-12-22
 
 ### Neu

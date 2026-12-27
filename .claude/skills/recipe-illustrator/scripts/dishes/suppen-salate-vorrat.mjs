@@ -1,8 +1,22 @@
 import * as F from "../food.mjs";
 import * as K from "../kit.mjs";
-import { at, blob, C, circ, D, L, P, R } from "../lib.mjs";
+import { at, blob, C, circ, D, INK, L, P, R } from "../lib.mjs";
 
 const { rep, pick, pl, grp, clipTo, pile, bowl, pepper, spots, swirl } = K;
+// Maiskorn und Bruchstück eines Tortilla-Chips
+const corn = () =>
+  P("M-15 -12Q0 -24 15 -12Q19 6 4 18Q0 21 -4 18Q-19 6 -15 -12Z", pick(["#f7c93a", "#f3b92c", "#fad75e"]), { sw: 3 }) +
+  D(-5, -7, 4, "#fff0b0");
+const chip = (k = 1) => {
+  const j = () => R(-9, 9) * k;
+  return (
+    P(
+      `M${-34 * k + j()} ${26 * k + j()}L${j()} ${-36 * k + j()}L${36 * k + j()} ${22 * k + j()}Q0 ${32 * k} ${-34 * k} ${26 * k}Z`,
+      pick(["#eeb443", "#f3c25a", "#e6a636"]),
+      { sw: 3.5 },
+    ) + rep(5, () => D(R(-14, 14) * k, R(-8, 18) * k, R(2, 4), "#b06f1e", 0.7))
+  );
+};
 const soup = (rim, c, c2, deco) => bowl(rim, c, D(-50, -40, 290, c2, 0.6) + deco);
 export default {
   "altlaender-apfelsuppe": [
@@ -42,6 +56,100 @@ export default {
           ]) +
           pile(300, [[34, K.par]]),
       ),
+  ],
+  "tex-mex-maiscremesuppe": [
+    "V",
+    () => {
+      const chicken = () =>
+        P(blob(R(46, 62), R(24, 32), 0.14, 10), pick(["#f0d3a4", "#e9c48e", "#f5dfb8"])) +
+        P(blob(R(22, 32), R(9, 14), 0.2, 8), "#c8703a", { line: 0, op: 0.5 });
+      const leek = () => {
+        const c = pick(["#79b544", "#9ccb62", "#5f9f45"]);
+        return L("M-24 10A25 25 0 0 1 24 10", INK, 18) + L("M-24 10A25 25 0 0 1 24 10", c, 11);
+      };
+      return soup(
+        "#b3204a",
+        "#f3c566",
+        "#f8d98c",
+        spots(40, 360, ["#e08a3c", "#fbe6a8"], 4, 11, 0.6) +
+          pile(330, [
+            [17, chicken],
+            [52, corn, 1.05],
+            [24, leek],
+          ]) +
+          pl(120, 90, 0, 1, pile(170, [[22, () => chip(0.8)]])) +
+          pl(
+            -115,
+            -95,
+            0,
+            1,
+            grp(
+              P(blob(98, 82, 0.09, 11), "#fffdf6") + L("M-58 18Q-30 -46 34 -34M-24 40Q20 44 52 2", "#ddd5bf", 8, 0.8),
+            ),
+          ) +
+          pile(300, [[20, K.strip("#d3221c", "#f58a72", 26, 8)]]) +
+          pepper(40, 340),
+      );
+    },
+  ],
+  "veganer-tex-mex-salat": [
+    "H",
+    () => {
+      const romaine = () => {
+        const c = pick(["#8fc255", "#a9d36c", "#6fae43", "#cfe59a"]);
+        return (
+          P(
+            `M-70 ${R(-14, -6)}Q-40 ${R(-34, -20)} -8 -14Q28 ${R(-34, -18)} 70 ${R(-14, -4)}L68 14Q30 ${R(14, 30)} 0 16Q-40 ${R(16, 32)} -70 14Z`,
+            c,
+            { sw: 3.5 },
+          ) + L("M-56 2Q0 -6 56 3", "#eef7cf", 6, 0.8)
+        );
+      };
+      const bean = () =>
+        P(
+          "M-24 -4C-22 -20 20 -22 25 -4C27 12 12 17 4 11Q-2 7 -8 12C-18 17 -26 10 -24 -4Z",
+          pick(["#3b2430", "#4a2c38"]),
+          {
+            sw: 3,
+          },
+        ) + L("M-12 -9Q0 -14 11 -10", "#a58794", 4, 0.8);
+      const sweet = K.dice("#e8792a", "#f9b26a", 37);
+      return bowl(
+        "#4f6f58",
+        "#b9d97e",
+        pile(385, [[110, romaine]]) +
+          pile(355, [
+            [58, bean],
+            [66, corn],
+            [22, romaine, 0.8],
+          ]) +
+          pile(345, [
+            [24, () => chip(0.95)],
+            [19, sweet],
+          ]) +
+          pile(340, [[30, K.spr, 0.9]]) +
+          pl(
+            -120,
+            95,
+            0,
+            1,
+            grp(
+              P(blob(128, 108, 0.08, 13), "#a3c04c") +
+                rep(26, () =>
+                  pl(
+                    R(-84, 84),
+                    R(-68, 68),
+                    R(360),
+                    1,
+                    P(blob(R(12, 24), R(9, 16), 0.2, 8), pick(["#c3d873", "#8fb040", "#b4cc5e"]), { sw: 2 }),
+                  ),
+                ) +
+                rep(20, () => D(R(-76, 76), R(-62, 62), R(5, 11), pick(["#dbe79c", "#84a63a"]), 0.85)),
+            ),
+          ) +
+          pepper(40, 340),
+      );
+    },
   ],
   "avocado-mango-salsa": [
     "H",
