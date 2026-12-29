@@ -4,6 +4,16 @@ Wichtige Änderungen an der Seite. Format: [Keep a Changelog](https://keepachang
 Versionen nach Datum (`JJJJ.M.T`, ohne führende Nullen). Veröffentlichen: siehe [README](README.md#veröffentlichen).
 Ältere Versionen ohne Changelog: Git-Tags `2024.06.16` bis `2026.10.13`.
 
+## [2026.12.29] - 2026-12-29
+
+### Neu
+
+- Rezept: Bratapfelsorbet mit Schokopraline und weißer Mousse.
+
+### Behoben
+
+- Einkaufsliste: Tonkabohne steht bei den Gewürzen, Marzipan und Konfitüre bei Backen & Süßes, Haferflocken, Apfelsaft, Whisky und Schokoladenlikör beim Vorrat.
+
 ## [2026.12.27] - 2026-12-27
 
 ### Neu

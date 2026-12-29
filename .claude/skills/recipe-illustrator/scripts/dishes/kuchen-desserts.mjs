@@ -468,4 +468,37 @@ export default {
     },
     { k: 1.2 },
   ],
+  "bratapfelsorbet-mit-schokopraline-und-weisser-mousse": [
+    "S",
+    () => {
+      const q = (c, h, s) =>
+        P("M-150 0C-124 -100 124 -100 150 0C124 100 -124 100 -150 0Z", c) +
+        L("M-122 -12C-80 -62 80 -62 122 -12", h, 15, 0.8) +
+        L("M-114 22C-64 48 64 48 114 22", s, 8, 0.6);
+      const praline = () =>
+        P("M-88 -70L74 -84L92 58L-70 76Z", "#4a2616") +
+        P("M-88 -70L74 -84L80 -40L-82 -24Z", "#6b3e28", { line: 0, op: 0.6 }) +
+        rep(60, () => D(R(-70, 72), R(-62, 56), R(2.5, 7), pick(["#8a5a3a", "#a87850"]), 0.8));
+      const nut = () =>
+        P(blob(R(17, 24), R(12, 17), 0.14, 7), pick(["#c47a2c", "#a8602a", "#dc9a48"]), { sw: 3 }) +
+        D(-5, -5, 4, "#fbe3b0", 0.9);
+      const crumb = () => P(blob(R(13, 25), R(11, 20), 0.2, 7), pick(["#a8683a", "#bd8048", "#94562c"]), { sw: 2.6 });
+      return (
+        plate("#b3204a", 460) +
+        `<g transform="translate(0 -10) scale(1.32)"><g transform="rotate(-14)">${K.pile(
+          300,
+          [
+            [120, crumb],
+            [34, nut],
+          ],
+          0.52,
+        )}</g>` +
+        at(-190, 0, -30, 1, q("#dfae5c", "#f8dfa0", "#a8702e"), "m") +
+        at(20, -70, 8, 1.05, praline(), "m") +
+        at(190, 20, -30, 1, q("#fffaf0", "#ffffff", "#d9cba8"), "m") +
+        `<g transform="translate(-10 110)">${K.pile(110, [[14, nut]], 0.5)}</g></g>`
+      );
+    },
+    { k: 1.15 },
+  ],
 };

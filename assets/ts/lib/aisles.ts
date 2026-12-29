@@ -30,19 +30,19 @@ const AISLES: Aisle[] = [
   {
     name: "Backen & Süßes",
     words: words(
-      "backpulver hirschhornsalz kakao keks mandel mehl natron nuss nüsse puderzucker rosine schokolade speisestärke stärke vanille zucker honig sirup marmelade haselnuss walnuss kuvertüre gelatine trockenhefe dicksaft pinienkern kerne",
+      "backpulver hirschhornsalz kakao keks mandel mehl natron nuss nüsse puderzucker rosine schokolade speisestärke stärke vanille zucker honig sirup marmelade haselnuss walnuss kuvertüre gelatine trockenhefe dicksaft pinienkern kerne marzipan konfitüre",
     ),
   },
   {
     name: "Vorrat",
     words: words(
-      "brühe gemüsebrühe bulgur couscous dose essig glasnudel gnocchi kichererbse kokosmilch linse nudel pasta quinoa reis sesam soße sauce sojasoße spaghetti tahin tomatenmark udon senf ketchup mayo brot bun wrap tortilla laugenstange panko paniermehl wein sambal",
+      "brühe gemüsebrühe bulgur couscous dose essig glasnudel gnocchi kichererbse kokosmilch linse nudel pasta quinoa reis sesam soße sauce sojasoße spaghetti tahin tomatenmark udon senf ketchup mayo brot bun wrap tortilla laugenstange panko paniermehl wein sambal haferflocken apfelsaft whisky schokoladenlikör",
     ),
   },
   {
     name: "Gewürze & Öl",
     words: words(
-      "anis cayenne curry gewürz knoblauchpulver kardamom kreuzkümmel kümmel lorbeer muskat nelke oregano öl olivenöl pflanzenöl rapsöl sesamöl sonnenblumenöl kokosöl chiliöl paprikapulver pfeffer salz sternanis zimt kurkuma chiliflocken ingwerpulver",
+      "anis cayenne curry gewürz knoblauchpulver kardamom kreuzkümmel kümmel lorbeer muskat nelke oregano öl olivenöl pflanzenöl rapsöl sesamöl sonnenblumenöl kokosöl chiliöl paprikapulver pfeffer salz sternanis zimt kurkuma chiliflocken ingwerpulver tonkabohne",
     ),
   },
 ];
